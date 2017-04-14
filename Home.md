@@ -3,6 +3,10 @@
 
 아래에서 업데이트 된 것만 확인
 
+[제1장 기초사항](/pdf/제1장 기초사항.pdf)
+
+[a](/pdf/a.pdf)
+
 [자바 개발환경 구축](http://tryhelloworld.co.kr/courses/자바-입문/lessons/자바-개발환경-구축) <- 이거 미리 설치해보기
 * [스터디계획](./study/study-plan.md) **2017.03.27 업데이트**
 * [스터디기록](./study/study-record.md) **2017.03.27 업데이트**
