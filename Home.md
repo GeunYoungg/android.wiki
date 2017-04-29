@@ -1,11 +1,18 @@
 # Android
 **졸업작품을 위한 안드로이드 앱 만들기 프로젝트**
 
-아래에서 업데이트 된 것만 확인
+>아래 진도 1.2랑 2.1 정독 ([참고](#참고)에 블루투스 예제 있음.)
 
 ## 진도
 
-- 변수의 scope와 static ~ 오버라이딩 실습까지
+1. 안드로이드 폰에 Hello World 찍기
+    1) [Android 프로젝트 생성](https://developer.android.com/training/basics/firstapp/creating-project.html?hl=ko)
+    2) [실제 기기에서 실행](https://developer.android.com/training/basics/firstapp/running-app.html?hl=ko#RealDevice) - 여기까지만 해봐도 됨.
+    3) [간단한 사용자 인터페이스 구축](https://developer.android.com/training/basics/firstapp/building-ui.html?hl=ko)
+    4) [안드로이드 공식 블루투스 문서][안드로이드 공식 블루투스 문서]
+2. 블루투스 원리 이해
+    1. [네이버 블로그 - 블루투스(Bluetooth)의 원리와 이해](http://m.blog.naver.com/k_dynamic/220433232743)
+- <del>변수의 scope와 static ~ 오버라이딩 실습까지</del> 클래스까지 다 했다. 자바 끝(2017-04-28-금)
 - 5월 1주 안드로이드 시작
     - 메소드 몇개 추가해보고
     - layout 스타일링 연습시켜보자.
@@ -81,5 +88,9 @@
 
 ## 참고
 
-* [블루투스 기초](http://www.hardcopyworld.com/ngine/aduino/index.php/archives/2101)
-* [[아두이노] 블루투스로 컨트롤하는 무선조종 자동차](http://deneb21.tistory.com/311)
+- [블루투스 기초](http://www.hardcopyworld.com/ngine/aduino/index.php/archives/2101)
+- <del>[[아두이노] 블루투스로 컨트롤하는 무선조종 자동차](http://deneb21.tistory.com/311)</del>
+- [Raspberry pi 3와 Android간에 bluetooth 태스트 ( 문자열 주고 받기 )](http://webnautes.tistory.com/995)
+
+<!-- 링크 -->
+[안드로이드 공식 블루투스 문서]: https://developer.android.com/guide/topics/connectivity/bluetooth.html
