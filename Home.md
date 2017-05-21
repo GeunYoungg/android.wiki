@@ -1,7 +1,9 @@
 # Android
 **졸업작품을 위한 안드로이드 앱 만들기 프로젝트**
 
->아래 진도 1.2랑 2.1 정독 ([참고](#참고)에 블루투스 예제 있음.)
+><del>아래 진도 1.2랑 2.1 정독 ([참고](#참고)에 블루투스 예제 있음.)</del>
+
+>2017.05.21(일) 예정 이였으나 밀림. 진도 3.
 
 ## 진도
 
@@ -16,6 +18,10 @@
 - 5월 1주 안드로이드 시작
     - 메소드 몇개 추가해보고
     - layout 스타일링 연습시켜보자.
+3. 블루투스 앱 만들기
+    1. [안드로이드 공식 블루투스 API가이드](https://developer.android.com/guide/topics/connectivity/bluetooth.html?hl=ko)
+    2. [안드로이드 공식 블루투스 채팅 예제](https://github.com/googlesamples/android-BluetoothChat)
+        - [안드로이드 공식 예제 사이트](https://developer.android.com/samples/index.html?hl=ko) - 여기서 bluetooth 검색하면 관련된 예제 나옴.
 
 [자바 개발환경 구축](http://tryhelloworld.co.kr/courses/자바-입문/lessons/자바-개발환경-구축) <- 이거 미리 설치해보기
 * [스터디계획](./study/study-plan.md) **2017.03.27 업데이트**
